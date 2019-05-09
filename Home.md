@@ -1,14 +1,8 @@
-Hi Alfonso
+what is your skype id?
 
-Are you on skype?
-
-I think it is better the skype than freelancer for communicating.
-
-my skype id : james.wmsoft@outlook.com
-please add me on your skype.
-
-Please dont mention the word "skype".
-Freelancer doesnt allow to chat on out of freelancer.
+I can add you on  my side.
+my skype id : Alex Mun
+skype email: james.wmsoft@outlook.com
 
 
 
