@@ -1,10 +1,11 @@
 Hi Alfonso
 
 Are you on skype?
-I have many questions for your project while I am working.
-So I need to have a good communication with you.
 
-I think it is better the skype than freelancer.
+I think it is better the skype than freelancer for communicating.
+
+my skype id : james.wmsoft@outlook.com
+please add me on your skype.
 
 Please dont mention the word "skype".
 Freelancer doesnt allow to chat on out of freelancer.
